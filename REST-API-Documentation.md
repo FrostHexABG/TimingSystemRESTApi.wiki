@@ -2,6 +2,6 @@ All api requests require an `api_key` parameter. This `api_key` must be listed i
 
 GET `/api/v1/readonly/events/heats/scoreboards`     
 
-GET `/api/v1/readonly/tracks/` - Returns a list of track internal names.      
+GET `/api/v1/readonly/tracks/` - Returns the total number of tracks as well as a list of all track command names.     
 
 GET `/api/v1/readonly/track/:trackname` - Returns extensive details about the given :trackname      
