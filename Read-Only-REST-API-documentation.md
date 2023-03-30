@@ -2,10 +2,10 @@ All api requests require an `api_key` parameter. This `api_key` must be listed i
 
 GET `/api/v1/readonly/events/heats/scoreboards` - [DEPRECIATED] Returns the exact lines from a spectators scoreboard.
 
-GET `/api/v1/readonly/tracks/` - Returns the total number of tracks as well as a list of all track command names.     
+GET `/api/v1/readonly/tracks` - Returns the total number of tracks as well as a list of all track command names.     
 
-GET `/api/v1/readonly/track/:trackname` - Returns extensive details about the given :trackname      
+GET `/api/v1/readonly/tracks/:trackname` - Returns extensive details about the given :trackname      
 
-GET `/api/v1/readonly/player/:uuid` - Returns the TPlayer data for the given UUID.     
+GET `/api/v1/readonly/players/:uuid` - Returns the TPlayer data for the given UUID.     
 
-GET `/api/v1/readonly/events/runningheats/` - Returns an array of running heats. Each heat contains the live scoreboard information for that heat.    
+GET `/api/v1/readonly/events/running-heats` - Returns an array of running heats. Each heat contains the live scoreboard information for that heat.    
