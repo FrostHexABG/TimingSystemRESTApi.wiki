@@ -1,7 +1,5 @@
 All api requests require an `api_key` parameter. This `api_key` must be listed in the config.yml file to allow access to the api.     
 
-GET `/api/v1/readonly/events/heats/scoreboards` - [DEPRECIATED] Returns the exact lines from a spectators scoreboard.
-
 GET `/api/v1/readonly/tracks` - Returns the total number of tracks as well as a list of all track command names.     
 
 GET `/api/v1/readonly/tracks/:trackname` - Returns extensive details about the given :trackname      
