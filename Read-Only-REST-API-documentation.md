@@ -4,6 +4,8 @@ GET `/api/v1/readonly/tracks` - Returns the total number of tracks as well as a 
 
 GET `/api/v1/readonly/tracks/:trackname` - Returns extensive details about the given :trackname      
 
-GET `/api/v1/readonly/players/:uuid` - Returns the TPlayer data for the given UUID.     
+GET `/api/v1/readonly/players/:uuid` - Returns the TPlayer data for the given UUID. 
+
+GET `/api/v1/readonly/players/:username` - Returns the TPlayer data for the given username.         
 
 GET `/api/v1/readonly/events/running-heats` - Returns an array of running heats. Each heat contains the live scoreboard information for that heat.    
