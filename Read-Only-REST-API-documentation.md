@@ -13,3 +13,5 @@ GET `/api/v1/readonly/players/:uuid` - Returns the TPlayer data for the given UU
 GET `/api/v1/readonly/players/:username` - Returns the TPlayer data for the given username.         
 
 GET `/api/v1/readonly/events/running-heats` - Returns an array of running heats. Each heat contains the live scoreboard information for that heat.    
+
+GET `/api/v1/readonly/events/results/:eventname` - Returns event results for the given `:eventname`.    
