@@ -1,5 +1,7 @@
 All api requests require an `api_key` parameter. This `api_key` must be listed in the config.yml file to allow access to the api.     
 
+### TimingSystem Endpoints
+
 GET `/api/v1/readonly/tracks` - Returns the total number of tracks as well as a list of all track command names.   
 
 GET `/api/v3/readonly/tracks` - Returns the total number of tracks as well as an object with details on each track.     
@@ -15,3 +17,19 @@ GET `/api/v1/readonly/players/:username` - Returns the TPlayer data for the give
 GET `/api/v1/readonly/events/running-heats` - Returns an array of running heats. Each heat contains the live scoreboard information for that heat.    
 
 GET `/api/v1/readonly/events/results/:eventname` - Returns event results for the given `:eventname`.    
+
+### TimingLeague Endpoints
+
+GET `/api/v4/readonly/leagues` - Returns a list of leagues with basic details.     
+
+GET `/api/v4/readonly/leagues/:name` - Returns details on a certain league.    
+
+GET `/api/v4/readonly/leagues/:name/standings/drivers` - Returns standings for drivers in certain league.    
+
+GET `/api/v4/readonly/leagues/:name/standings/teams` - Returns standings for teams in a certain league.    
+
+GET `/api/v4/readonly/leagues/:name/calendar` - Returns the calendar for a certain league.     
+
+GET `/api/v4/readonly/leagues/:name/team/:team` - Returns the details on a certain team.    
+
+GET `/api/v4/readonly/leagues/:name/categories` - Returns the list of league catagories.    
