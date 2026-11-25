@@ -16,6 +16,8 @@ GET `/api/v1/readonly/players/:username` - Returns the TPlayer data for the give
 
 GET `/api/v1/readonly/events/running-heats` - Returns an array of running heats. Each heat contains the live scoreboard information for that heat.    
 
+GET `/api/v1/readonly/events` - Returns an array of events.   
+
 GET `/api/v1/readonly/events/results/:eventname` - Returns event results for the given `:eventname`.    
 
 ### TimingLeague Endpoints
